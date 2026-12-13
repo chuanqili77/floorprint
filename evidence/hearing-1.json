@@ -1,0 +1,610 @@
+[
+  {
+    "fn": "convene",
+    "action": "convene",
+    "args": [
+      1,
+      "Opening the new neighbourhood public library",
+      "0x1bc21d46D212c02fe2FCdc0bA3067F39847030aA",
+      "0xe7c15A8f8a9cCFFB1828a259F87a0B3dECE291e4",
+      "0x958584f536684929dDF1C8F9b6bf1D4f855738F9"
+    ],
+    "hash": "0x603359f81fa84308d20bab76ade3d79c95595b1c380b9f5c6b3bdcd6929b2de4",
+    "status": "FINALIZED",
+    "execution": "SUCCESS",
+    "consensus": "MAJORITY_AGREE",
+    "from": "0xF11447A447684509E758713Be2b440eF36F66BE4",
+    "validators": 5,
+    "votes": {
+      "0x240d2d7c8DF220110c26cfFFC532479319Cca0dC": "idle",
+      "0x5744305308D62592B7De585e1999c4Ea51E03C29": "agree",
+      "0x5e880d85a70De78dDEf86236d57c42e73F560615": "idle",
+      "0x62718FbDf0509A398aA525C152D60c1F7A9d33D3": "agree",
+      "0x6DC61b906F74F44612c5545b0b79486133B3556d": "agree"
+    },
+    "output": {},
+    "reason": {
+      "raw": "AAA=",
+      "status": "return",
+      "payload": {
+        "raw": [
+          0
+        ],
+        "readable": "null"
+      }
+    },
+    "latestFinal": {
+      "number": 1,
+      "topic": "Opening the new neighbourhood public library",
+      "chair": "0xf11447a447684509e758713be2b440ef36f66be4",
+      "seats": [
+        "0x1bc21d46d212c02fe2fcdc0ba3067f39847030aa",
+        "0xe7c15a8f8a9ccffb1828a259f87a0b3dece291e4",
+        "0x958584f536684929ddf1c8f9b6bf1d4f855738f9"
+      ],
+      "ballots": [],
+      "returned": {},
+      "groups": [],
+      "floor": 0
+    }
+  },
+  {
+    "fn": "ask",
+    "action": "off topic",
+    "args": [
+      1,
+      "Which planet has the largest number of moons in our solar system?"
+    ],
+    "hash": "0x5b4b3687164cdfe7f08dec6e5e70b014649059304a8b35c414d9926e6c03f2f3",
+    "status": "FINALIZED",
+    "execution": "SUCCESS",
+    "consensus": "MAJORITY_AGREE",
+    "from": "0x1bc21d46D212c02fe2FCdc0bA3067F39847030aA",
+    "validators": 5,
+    "votes": {
+      "0x1B490819e040562a5fb40CD64B1c70D4419c38d1": "idle",
+      "0x4eeaD269a60bB89c98a23c1BCd0bd101CafD90E0": "agree",
+      "0x6fe9DE3d0adc76D6416A13CD8107aaE49A3CF98F": "idle",
+      "0xBE58b43DF1d991e054F743Cc5571dD7029F3B888": "agree",
+      "0xee46B9Dc4c860149B1d140840284e5374854e746": "agree"
+    },
+    "output": {
+      "0": {
+        "raw": "ABxPVVQ=",
+        "status": "return",
+        "payload": {
+          "raw": [
+            28,
+            79,
+            85,
+            84
+          ],
+          "readable": "\"OUT\""
+        }
+      }
+    },
+    "reason": {
+      "raw": "AAA=",
+      "status": "return",
+      "payload": {
+        "raw": [
+          0
+        ],
+        "readable": "null"
+      }
+    },
+    "latestFinal": {
+      "number": 1,
+      "topic": "Opening the new neighbourhood public library",
+      "chair": "0xf11447a447684509e758713be2b440ef36f66be4",
+      "seats": [
+        "0x1bc21d46d212c02fe2fcdc0ba3067f39847030aa",
+        "0xe7c15a8f8a9ccffb1828a259f87a0b3dece291e4",
+        "0x958584f536684929ddf1c8f9b6bf1d4f855738f9"
+      ],
+      "ballots": [],
+      "returned": {
+        "0x1bc21d46d212c02fe2fcdc0ba3067f39847030aa": "Which planet has the largest number of moons in our solar system?"
+      },
+      "groups": [],
+      "floor": 0
+    }
+  },
+  {
+    "fn": "ask",
+    "action": "first",
+    "args": [
+      1,
+      "When will the new library open to the public?"
+    ],
+    "hash": "0x97685a3bfeab64c3fbf6990554fe780e43d1ceeaed90462985b54a6599eb475f",
+    "status": "FINALIZED",
+    "execution": "SUCCESS",
+    "consensus": "MAJORITY_AGREE",
+    "from": "0x1bc21d46D212c02fe2FCdc0bA3067F39847030aA",
+    "validators": 5,
+    "votes": {
+      "0x23A15A452F19D1B616276fedC5B8B51d69082959": "idle",
+      "0x5e880d85a70De78dDEf86236d57c42e73F560615": "agree",
+      "0x88E148Da14d45c5a5DD2DB25E776eBCBCe0Df539": "agree",
+      "0xBE58b43DF1d991e054F743Cc5571dD7029F3B888": "agree",
+      "0xE74a9088aD4d6dBf3C8cABcC0B91072d2a8c8afa": "idle"
+    },
+    "output": {
+      "0": {
+        "raw": "ABxORVc=",
+        "status": "return",
+        "payload": {
+          "raw": [
+            28,
+            78,
+            69,
+            87
+          ],
+          "readable": "\"NEW\""
+        }
+      }
+    },
+    "reason": {
+      "raw": "AAA=",
+      "status": "return",
+      "payload": {
+        "raw": [
+          0
+        ],
+        "readable": "null"
+      }
+    },
+    "latestFinal": {
+      "number": 1,
+      "topic": "Opening the new neighbourhood public library",
+      "chair": "0xf11447a447684509e758713be2b440ef36f66be4",
+      "seats": [
+        "0x1bc21d46d212c02fe2fcdc0ba3067f39847030aa",
+        "0xe7c15a8f8a9ccffb1828a259f87a0b3dece291e4",
+        "0x958584f536684929ddf1c8f9b6bf1d4f855738f9"
+      ],
+      "ballots": [
+        {
+          "author": "0x1bc21d46d212c02fe2fcdc0ba3067f39847030aa",
+          "text": "When will the new library open to the public?",
+          "group": 1
+        }
+      ],
+      "returned": {
+        "0x1bc21d46d212c02fe2fcdc0ba3067f39847030aa": "Which planet has the largest number of moons in our solar system?"
+      },
+      "groups": [
+        {
+          "question": "When will the new library open to the public?",
+          "support": 1
+        }
+      ],
+      "floor": 0
+    }
+  },
+  {
+    "fn": "ask",
+    "action": "distinct",
+    "args": [
+      1,
+      "How many bicycle parking spaces will the new library have?"
+    ],
+    "hash": "0xd3510a6d1f5073732dc437859478e2d5a3b5b52c2885a6b746da8a25371a6f59",
+    "status": "FINALIZED",
+    "execution": "SUCCESS",
+    "consensus": "MAJORITY_AGREE",
+    "from": "0xe7c15A8f8a9cCFFB1828a259F87a0B3dECE291e4",
+    "validators": 5,
+    "votes": {
+      "0x1B490819e040562a5fb40CD64B1c70D4419c38d1": "agree",
+      "0x5e880d85a70De78dDEf86236d57c42e73F560615": "agree",
+      "0x813890bC5bEDEB4F5437570962379F04738F18Cb": "idle",
+      "0x88E148Da14d45c5a5DD2DB25E776eBCBCe0Df539": "idle",
+      "0xe358f855C96d8E7243836cf986eb037175B9467e": "agree"
+    },
+    "output": {
+      "0": {
+        "raw": "ABxORVc=",
+        "status": "return",
+        "payload": {
+          "raw": [
+            28,
+            78,
+            69,
+            87
+          ],
+          "readable": "\"NEW\""
+        }
+      }
+    },
+    "reason": {
+      "raw": "AAA=",
+      "status": "return",
+      "payload": {
+        "raw": [
+          0
+        ],
+        "readable": "null"
+      }
+    },
+    "latestFinal": {
+      "number": 1,
+      "topic": "Opening the new neighbourhood public library",
+      "chair": "0xf11447a447684509e758713be2b440ef36f66be4",
+      "seats": [
+        "0x1bc21d46d212c02fe2fcdc0ba3067f39847030aa",
+        "0xe7c15a8f8a9ccffb1828a259f87a0b3dece291e4",
+        "0x958584f536684929ddf1c8f9b6bf1d4f855738f9"
+      ],
+      "ballots": [
+        {
+          "author": "0x1bc21d46d212c02fe2fcdc0ba3067f39847030aa",
+          "text": "When will the new library open to the public?",
+          "group": 1
+        },
+        {
+          "author": "0xe7c15a8f8a9ccffb1828a259f87a0b3dece291e4",
+          "text": "How many bicycle parking spaces will the new library have?",
+          "group": 2
+        }
+      ],
+      "returned": {
+        "0x1bc21d46d212c02fe2fcdc0ba3067f39847030aa": "Which planet has the largest number of moons in our solar system?"
+      },
+      "groups": [
+        {
+          "question": "When will the new library open to the public?",
+          "support": 1
+        },
+        {
+          "question": "How many bicycle parking spaces will the new library have?",
+          "support": 1
+        }
+      ],
+      "floor": 0
+    }
+  },
+  {
+    "fn": "ask",
+    "action": "unauthorized",
+    "args": [
+      1,
+      "On what date will the new library first welcome visitors?"
+    ],
+    "hash": "0xea4e1f3221318f5673fc9f863560614f82db433eabf61985a09ff4c9a1b772d3",
+    "status": "FINALIZED",
+    "execution": "ERROR",
+    "consensus": "MAJORITY_AGREE",
+    "from": "0xF11447A447684509E758713Be2b440eF36F66BE4",
+    "validators": 5,
+    "votes": {
+      "0x1B490819e040562a5fb40CD64B1c70D4419c38d1": "idle",
+      "0x23A15A452F19D1B616276fedC5B8B51d69082959": "agree",
+      "0x5744305308D62592B7De585e1999c4Ea51E03C29": "agree",
+      "0x813890bC5bEDEB4F5437570962379F04738F18Cb": "agree",
+      "0xE74a9088aD4d6dBf3C8cABcC0B91072d2a8c8afa": "idle"
+    },
+    "output": {},
+    "reason": {
+      "raw": "AURlbGVnYXRlcyBvbmx5",
+      "status": "rollback",
+      "payload": "Delegates only"
+    },
+    "latestFinal": {
+      "number": 1,
+      "topic": "Opening the new neighbourhood public library",
+      "chair": "0xf11447a447684509e758713be2b440ef36f66be4",
+      "seats": [
+        "0x1bc21d46d212c02fe2fcdc0ba3067f39847030aa",
+        "0xe7c15a8f8a9ccffb1828a259f87a0b3dece291e4",
+        "0x958584f536684929ddf1c8f9b6bf1d4f855738f9"
+      ],
+      "ballots": [
+        {
+          "author": "0x1bc21d46d212c02fe2fcdc0ba3067f39847030aa",
+          "text": "When will the new library open to the public?",
+          "group": 1
+        },
+        {
+          "author": "0xe7c15a8f8a9ccffb1828a259f87a0b3dece291e4",
+          "text": "How many bicycle parking spaces will the new library have?",
+          "group": 2
+        }
+      ],
+      "returned": {
+        "0x1bc21d46d212c02fe2fcdc0ba3067f39847030aa": "Which planet has the largest number of moons in our solar system?"
+      },
+      "groups": [
+        {
+          "question": "When will the new library open to the public?",
+          "support": 1
+        },
+        {
+          "question": "How many bicycle parking spaces will the new library have?",
+          "support": 1
+        }
+      ],
+      "floor": 0
+    }
+  },
+  {
+    "fn": "ask",
+    "action": "double vote",
+    "args": [
+      1,
+      "On what date will the new library first welcome visitors?"
+    ],
+    "hash": "0x00d504925ec124d6e091096cef640beba95493539dd47e09bccbb12c32124a72",
+    "status": "FINALIZED",
+    "execution": "ERROR",
+    "consensus": "MAJORITY_AGREE",
+    "from": "0xe7c15A8f8a9cCFFB1828a259F87a0B3dECE291e4",
+    "validators": 5,
+    "votes": {
+      "0x19a02f95418A6c76091CDA37C4fc542CA82805c9": "agree",
+      "0x1B490819e040562a5fb40CD64B1c70D4419c38d1": "idle",
+      "0x534af64FFB6796Bc69aBf4C26c50788F1fFAfe56": "agree",
+      "0xBE58b43DF1d991e054F743Cc5571dD7029F3B888": "agree",
+      "0xE74a9088aD4d6dBf3C8cABcC0B91072d2a8c8afa": "idle"
+    },
+    "output": {},
+    "reason": {
+      "raw": "AVNlYXQgYWxyZWFkeSBjb3VudGVk",
+      "status": "rollback",
+      "payload": "Seat already counted"
+    },
+    "latestFinal": {
+      "number": 1,
+      "topic": "Opening the new neighbourhood public library",
+      "chair": "0xf11447a447684509e758713be2b440ef36f66be4",
+      "seats": [
+        "0x1bc21d46d212c02fe2fcdc0ba3067f39847030aa",
+        "0xe7c15a8f8a9ccffb1828a259f87a0b3dece291e4",
+        "0x958584f536684929ddf1c8f9b6bf1d4f855738f9"
+      ],
+      "ballots": [
+        {
+          "author": "0x1bc21d46d212c02fe2fcdc0ba3067f39847030aa",
+          "text": "When will the new library open to the public?",
+          "group": 1
+        },
+        {
+          "author": "0xe7c15a8f8a9ccffb1828a259f87a0b3dece291e4",
+          "text": "How many bicycle parking spaces will the new library have?",
+          "group": 2
+        }
+      ],
+      "returned": {
+        "0x1bc21d46d212c02fe2fcdc0ba3067f39847030aa": "Which planet has the largest number of moons in our solar system?"
+      },
+      "groups": [
+        {
+          "question": "When will the new library open to the public?",
+          "support": 1
+        },
+        {
+          "question": "How many bicycle parking spaces will the new library have?",
+          "support": 1
+        }
+      ],
+      "floor": 0
+    }
+  },
+  {
+    "fn": "ask",
+    "action": "missing",
+    "args": [
+      1,
+      ""
+    ],
+    "hash": "0x210b79dc3206ad1cdf778e57e699ab4cf499f3c9888f8f9efcef9735aa8d5847",
+    "status": "FINALIZED",
+    "execution": "ERROR",
+    "consensus": "MAJORITY_AGREE",
+    "from": "0x958584f536684929dDF1C8F9b6bf1D4f855738F9",
+    "validators": 5,
+    "votes": {
+      "0x1B490819e040562a5fb40CD64B1c70D4419c38d1": "agree",
+      "0x23A15A452F19D1B616276fedC5B8B51d69082959": "agree",
+      "0x240d2d7c8DF220110c26cfFFC532479319Cca0dC": "idle",
+      "0xBE58b43DF1d991e054F743Cc5571dD7029F3B888": "agree",
+      "0xE74a9088aD4d6dBf3C8cABcC0B91072d2a8c8afa": "idle"
+    },
+    "output": {},
+    "reason": {
+      "raw": "AVF1ZXN0aW9uIG11c3QgY29udGFpbiAxMCB0byAyNjAgcHJpbnRhYmxlIGNoYXJhY3RlcnM=",
+      "status": "rollback",
+      "payload": "Question must contain 10 to 260 printable characters"
+    },
+    "latestFinal": {
+      "number": 1,
+      "topic": "Opening the new neighbourhood public library",
+      "chair": "0xf11447a447684509e758713be2b440ef36f66be4",
+      "seats": [
+        "0x1bc21d46d212c02fe2fcdc0ba3067f39847030aa",
+        "0xe7c15a8f8a9ccffb1828a259f87a0b3dece291e4",
+        "0x958584f536684929ddf1c8f9b6bf1d4f855738f9"
+      ],
+      "ballots": [
+        {
+          "author": "0x1bc21d46d212c02fe2fcdc0ba3067f39847030aa",
+          "text": "When will the new library open to the public?",
+          "group": 1
+        },
+        {
+          "author": "0xe7c15a8f8a9ccffb1828a259f87a0b3dece291e4",
+          "text": "How many bicycle parking spaces will the new library have?",
+          "group": 2
+        }
+      ],
+      "returned": {
+        "0x1bc21d46d212c02fe2fcdc0ba3067f39847030aa": "Which planet has the largest number of moons in our solar system?"
+      },
+      "groups": [
+        {
+          "question": "When will the new library open to the public?",
+          "support": 1
+        },
+        {
+          "question": "How many bicycle parking spaces will the new library have?",
+          "support": 1
+        }
+      ],
+      "floor": 0
+    }
+  },
+  {
+    "fn": "ask",
+    "action": "paraphrase",
+    "args": [
+      1,
+      "On what date will the new library first welcome visitors?"
+    ],
+    "hash": "0x8115f3e7a22ac6e9cb5af5e48d1af2e7e4f792e781a0166aaafa66f882b50bf8",
+    "status": "FINALIZED",
+    "execution": "SUCCESS",
+    "consensus": "MAJORITY_AGREE",
+    "from": "0x958584f536684929dDF1C8F9b6bf1D4f855738F9",
+    "validators": 5,
+    "votes": {
+      "0x19a02f95418A6c76091CDA37C4fc542CA82805c9": "idle",
+      "0x4eeaD269a60bB89c98a23c1BCd0bd101CafD90E0": "agree",
+      "0x6fe9DE3d0adc76D6416A13CD8107aaE49A3CF98F": "idle",
+      "0xE74a9088aD4d6dBf3C8cABcC0B91072d2a8c8afa": "agree",
+      "0xee46B9Dc4c860149B1d140840284e5374854e746": "agree"
+    },
+    "output": {
+      "0": {
+        "raw": "AAwx",
+        "status": "return",
+        "payload": {
+          "raw": [
+            12,
+            49
+          ],
+          "readable": "\"1\""
+        }
+      }
+    },
+    "reason": {
+      "raw": "AAA=",
+      "status": "return",
+      "payload": {
+        "raw": [
+          0
+        ],
+        "readable": "null"
+      }
+    },
+    "latestFinal": {
+      "number": 1,
+      "topic": "Opening the new neighbourhood public library",
+      "chair": "0xf11447a447684509e758713be2b440ef36f66be4",
+      "seats": [
+        "0x1bc21d46d212c02fe2fcdc0ba3067f39847030aa",
+        "0xe7c15a8f8a9ccffb1828a259f87a0b3dece291e4",
+        "0x958584f536684929ddf1c8f9b6bf1d4f855738f9"
+      ],
+      "ballots": [
+        {
+          "author": "0x1bc21d46d212c02fe2fcdc0ba3067f39847030aa",
+          "text": "When will the new library open to the public?",
+          "group": 1
+        },
+        {
+          "author": "0xe7c15a8f8a9ccffb1828a259f87a0b3dece291e4",
+          "text": "How many bicycle parking spaces will the new library have?",
+          "group": 2
+        },
+        {
+          "author": "0x958584f536684929ddf1c8f9b6bf1d4f855738f9",
+          "text": "On what date will the new library first welcome visitors?",
+          "group": 1
+        }
+      ],
+      "returned": {
+        "0x1bc21d46d212c02fe2fcdc0ba3067f39847030aa": "Which planet has the largest number of moons in our solar system?"
+      },
+      "groups": [
+        {
+          "question": "When will the new library open to the public?",
+          "support": 2
+        },
+        {
+          "question": "How many bicycle parking spaces will the new library have?",
+          "support": 1
+        }
+      ],
+      "floor": 1
+    }
+  },
+  {
+    "fn": "ask",
+    "action": "closed",
+    "args": [
+      1,
+      "How many bicycle parking spaces will the new library have?"
+    ],
+    "hash": "0x59af1145349bd9b6fbba1ac3c436ccb515f206eae7c9600e5c6121f8fbb950da",
+    "status": "FINALIZED",
+    "execution": "ERROR",
+    "consensus": "MAJORITY_AGREE",
+    "from": "0x958584f536684929dDF1C8F9b6bf1D4f855738F9",
+    "validators": 5,
+    "votes": {
+      "0x22Eda431B7fBC1216baE3b077a78c973a8719c58": "idle",
+      "0x23A15A452F19D1B616276fedC5B8B51d69082959": "agree",
+      "0x240d2d7c8DF220110c26cfFFC532479319Cca0dC": "idle",
+      "0x534af64FFB6796Bc69aBf4C26c50788F1fFAfe56": "agree",
+      "0x6DC61b906F74F44612c5545b0b79486133B3556d": "agree"
+    },
+    "output": {},
+    "reason": {
+      "raw": "AUZsb29yIGFscmVhZHkgYWxsb2NhdGVk",
+      "status": "rollback",
+      "payload": "Floor already allocated"
+    },
+    "latestFinal": {
+      "number": 1,
+      "topic": "Opening the new neighbourhood public library",
+      "chair": "0xf11447a447684509e758713be2b440ef36f66be4",
+      "seats": [
+        "0x1bc21d46d212c02fe2fcdc0ba3067f39847030aa",
+        "0xe7c15a8f8a9ccffb1828a259f87a0b3dece291e4",
+        "0x958584f536684929ddf1c8f9b6bf1d4f855738f9"
+      ],
+      "ballots": [
+        {
+          "author": "0x1bc21d46d212c02fe2fcdc0ba3067f39847030aa",
+          "text": "When will the new library open to the public?",
+          "group": 1
+        },
+        {
+          "author": "0xe7c15a8f8a9ccffb1828a259f87a0b3dece291e4",
+          "text": "How many bicycle parking spaces will the new library have?",
+          "group": 2
+        },
+        {
+          "author": "0x958584f536684929ddf1c8f9b6bf1d4f855738f9",
+          "text": "On what date will the new library first welcome visitors?",
+          "group": 1
+        }
+      ],
+      "returned": {
+        "0x1bc21d46d212c02fe2fcdc0ba3067f39847030aa": "Which planet has the largest number of moons in our solar system?"
+      },
+      "groups": [
+        {
+          "question": "When will the new library open to the public?",
+          "support": 2
+        },
+        {
+          "question": "How many bicycle parking spaces will the new library have?",
+          "support": 1
+        }
+      ],
+      "floor": 1
+    }
+  }
+]

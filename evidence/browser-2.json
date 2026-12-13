@@ -1,0 +1,348 @@
+[
+  {
+    "hash": "0x273b3b92205f93f54a540f68710be07cff9bd32f10540e45179059c8a1f14b42",
+    "status": "FINALIZED",
+    "execution": "SUCCESS",
+    "consensus": "MAJORITY_AGREE",
+    "from": "0x58a03930FD7814Bf25d6A6eDa47A9C8ad9422d70",
+    "validators": 5,
+    "votes": {
+      "0x19a02f95418A6c76091CDA37C4fc542CA82805c9": "idle",
+      "0x23A15A452F19D1B616276fedC5B8B51d69082959": "agree",
+      "0x4eeaD269a60bB89c98a23c1BCd0bd101CafD90E0": "idle",
+      "0x62718FbDf0509A398aA525C152D60c1F7A9d33D3": "agree",
+      "0xe358f855C96d8E7243836cf986eb037175B9467e": "agree"
+    },
+    "output": {},
+    "reason": {
+      "raw": "AAA=",
+      "status": "return",
+      "payload": {
+        "raw": [
+          0
+        ],
+        "readable": "null"
+      }
+    },
+    "fn": "convene",
+    "args": [
+      2,
+      "The riverside park renovation",
+      "0xf960C6Ab0dcfA7e8f3599B47753a1732D0615901",
+      "0x58AE19060a2c2EE51C4C46EF6F2eE23aD1417709",
+      "0x432559A085EdeeD14b2AB09ce95a3701Fb5193BC"
+    ],
+    "latestFinal": {
+      "number": 2,
+      "topic": "The riverside park renovation",
+      "chair": "0x58a03930fd7814bf25d6a6eda47a9c8ad9422d70",
+      "seats": [
+        "0xf960c6ab0dcfa7e8f3599b47753a1732d0615901",
+        "0x58ae19060a2c2ee51c4c46ef6f2ee23ad1417709",
+        "0x432559a085edeed14b2ab09ce95a3701fb5193bc"
+      ],
+      "ballots": [],
+      "returned": {},
+      "groups": [],
+      "floor": 0
+    }
+  },
+  {
+    "hash": "0x8ec2b13b765b0ec9267d4395fe3e1de1ab4554e9128ec1423f94485139db8918",
+    "status": "FINALIZED",
+    "execution": "SUCCESS",
+    "consensus": "MAJORITY_AGREE",
+    "from": "0xf960C6Ab0dcfA7e8f3599B47753a1732D0615901",
+    "validators": 5,
+    "votes": {
+      "0x1B490819e040562a5fb40CD64B1c70D4419c38d1": "idle",
+      "0x21e4F7ba6Ec0fbf70C019fbc0F9A797c3ed1F969": "agree",
+      "0x5e880d85a70De78dDEf86236d57c42e73F560615": "idle",
+      "0x6DC61b906F74F44612c5545b0b79486133B3556d": "agree",
+      "0xee46B9Dc4c860149B1d140840284e5374854e746": "agree"
+    },
+    "output": {
+      "0": {
+        "raw": "ABxPVVQ=",
+        "status": "return",
+        "payload": {
+          "raw": [
+            28,
+            79,
+            85,
+            84
+          ],
+          "readable": "\"OUT\""
+        }
+      }
+    },
+    "reason": {
+      "raw": "AAA=",
+      "status": "return",
+      "payload": {
+        "raw": [
+          0
+        ],
+        "readable": "null"
+      }
+    },
+    "fn": "ask",
+    "args": [
+      2,
+      "How many players are on a baseball team?"
+    ],
+    "latestFinal": {
+      "number": 2,
+      "topic": "The riverside park renovation",
+      "chair": "0x58a03930fd7814bf25d6a6eda47a9c8ad9422d70",
+      "seats": [
+        "0xf960c6ab0dcfa7e8f3599b47753a1732d0615901",
+        "0x58ae19060a2c2ee51c4c46ef6f2ee23ad1417709",
+        "0x432559a085edeed14b2ab09ce95a3701fb5193bc"
+      ],
+      "ballots": [],
+      "returned": {
+        "0xf960c6ab0dcfa7e8f3599b47753a1732d0615901": "How many players are on a baseball team?"
+      },
+      "groups": [],
+      "floor": 0
+    }
+  },
+  {
+    "hash": "0xaada151739712d7b903e9cdf5415d501d669f5bed70340089bd77c89e08a61ef",
+    "status": "FINALIZED",
+    "execution": "SUCCESS",
+    "consensus": "MAJORITY_AGREE",
+    "from": "0xf960C6Ab0dcfA7e8f3599B47753a1732D0615901",
+    "validators": 5,
+    "votes": {
+      "0x4eeaD269a60bB89c98a23c1BCd0bd101CafD90E0": "agree",
+      "0x62718FbDf0509A398aA525C152D60c1F7A9d33D3": "idle",
+      "0xBE58b43DF1d991e054F743Cc5571dD7029F3B888": "agree",
+      "0xE74a9088aD4d6dBf3C8cABcC0B91072d2a8c8afa": "idle",
+      "0xee46B9Dc4c860149B1d140840284e5374854e746": "agree"
+    },
+    "output": {
+      "0": {
+        "raw": "ABxORVc=",
+        "status": "return",
+        "payload": {
+          "raw": [
+            28,
+            78,
+            69,
+            87
+          ],
+          "readable": "\"NEW\""
+        }
+      }
+    },
+    "reason": {
+      "raw": "AAA=",
+      "status": "return",
+      "payload": {
+        "raw": [
+          0
+        ],
+        "readable": "null"
+      }
+    },
+    "fn": "ask",
+    "args": [
+      2,
+      "How much will the park renovation cost in total?"
+    ],
+    "latestFinal": {
+      "number": 2,
+      "topic": "The riverside park renovation",
+      "chair": "0x58a03930fd7814bf25d6a6eda47a9c8ad9422d70",
+      "seats": [
+        "0xf960c6ab0dcfa7e8f3599b47753a1732d0615901",
+        "0x58ae19060a2c2ee51c4c46ef6f2ee23ad1417709",
+        "0x432559a085edeed14b2ab09ce95a3701fb5193bc"
+      ],
+      "ballots": [
+        {
+          "author": "0xf960c6ab0dcfa7e8f3599b47753a1732d0615901",
+          "text": "How much will the park renovation cost in total?",
+          "group": 1
+        }
+      ],
+      "returned": {
+        "0xf960c6ab0dcfa7e8f3599b47753a1732d0615901": "How many players are on a baseball team?"
+      },
+      "groups": [
+        {
+          "question": "How much will the park renovation cost in total?",
+          "support": 1
+        }
+      ],
+      "floor": 0
+    }
+  },
+  {
+    "hash": "0x2e557e0fcebde8ec4f48bb03f13c11987a81c1c57a9fff53e636cf39147ba3a3",
+    "status": "FINALIZED",
+    "execution": "SUCCESS",
+    "consensus": "MAJORITY_AGREE",
+    "from": "0x58AE19060a2c2EE51C4C46EF6F2eE23aD1417709",
+    "validators": 5,
+    "votes": {
+      "0x1B490819e040562a5fb40CD64B1c70D4419c38d1": "idle",
+      "0x5744305308D62592B7De585e1999c4Ea51E03C29": "idle",
+      "0x6DC61b906F74F44612c5545b0b79486133B3556d": "agree",
+      "0x6fe9DE3d0adc76D6416A13CD8107aaE49A3CF98F": "agree",
+      "0x813890bC5bEDEB4F5437570962379F04738F18Cb": "agree"
+    },
+    "output": {
+      "0": {
+        "raw": "ABxORVc=",
+        "status": "return",
+        "payload": {
+          "raw": [
+            28,
+            78,
+            69,
+            87
+          ],
+          "readable": "\"NEW\""
+        }
+      }
+    },
+    "reason": {
+      "raw": "AAA=",
+      "status": "return",
+      "payload": {
+        "raw": [
+          0
+        ],
+        "readable": "null"
+      }
+    },
+    "fn": "ask",
+    "args": [
+      2,
+      "When will the riverside park reopen to the public?"
+    ],
+    "latestFinal": {
+      "number": 2,
+      "topic": "The riverside park renovation",
+      "chair": "0x58a03930fd7814bf25d6a6eda47a9c8ad9422d70",
+      "seats": [
+        "0xf960c6ab0dcfa7e8f3599b47753a1732d0615901",
+        "0x58ae19060a2c2ee51c4c46ef6f2ee23ad1417709",
+        "0x432559a085edeed14b2ab09ce95a3701fb5193bc"
+      ],
+      "ballots": [
+        {
+          "author": "0xf960c6ab0dcfa7e8f3599b47753a1732d0615901",
+          "text": "How much will the park renovation cost in total?",
+          "group": 1
+        },
+        {
+          "author": "0x58ae19060a2c2ee51c4c46ef6f2ee23ad1417709",
+          "text": "When will the riverside park reopen to the public?",
+          "group": 2
+        }
+      ],
+      "returned": {
+        "0xf960c6ab0dcfa7e8f3599b47753a1732d0615901": "How many players are on a baseball team?"
+      },
+      "groups": [
+        {
+          "question": "How much will the park renovation cost in total?",
+          "support": 1
+        },
+        {
+          "question": "When will the riverside park reopen to the public?",
+          "support": 1
+        }
+      ],
+      "floor": 0
+    }
+  },
+  {
+    "hash": "0xebd01c21b09c4e4ee81d6f9bfc2ed1fbf60e2e5bb2fc187ceca319d6fb037292",
+    "status": "FINALIZED",
+    "execution": "SUCCESS",
+    "consensus": "MAJORITY_AGREE",
+    "from": "0x432559A085EdeeD14b2AB09ce95a3701Fb5193BC",
+    "validators": 5,
+    "votes": {
+      "0x21e4F7ba6Ec0fbf70C019fbc0F9A797c3ed1F969": "agree",
+      "0x5e880d85a70De78dDEf86236d57c42e73F560615": "idle",
+      "0x6DC61b906F74F44612c5545b0b79486133B3556d": "agree",
+      "0x6fe9DE3d0adc76D6416A13CD8107aaE49A3CF98F": "agree",
+      "0xe358f855C96d8E7243836cf986eb037175B9467e": "idle"
+    },
+    "output": {
+      "0": {
+        "raw": "AAwy",
+        "status": "return",
+        "payload": {
+          "raw": [
+            12,
+            50
+          ],
+          "readable": "\"2\""
+        }
+      }
+    },
+    "reason": {
+      "raw": "AAA=",
+      "status": "return",
+      "payload": {
+        "raw": [
+          0
+        ],
+        "readable": "null"
+      }
+    },
+    "fn": "ask",
+    "args": [
+      2,
+      "What is the date when visitors can enter the riverside park again after renovations?"
+    ],
+    "latestFinal": {
+      "number": 2,
+      "topic": "The riverside park renovation",
+      "chair": "0x58a03930fd7814bf25d6a6eda47a9c8ad9422d70",
+      "seats": [
+        "0xf960c6ab0dcfa7e8f3599b47753a1732d0615901",
+        "0x58ae19060a2c2ee51c4c46ef6f2ee23ad1417709",
+        "0x432559a085edeed14b2ab09ce95a3701fb5193bc"
+      ],
+      "ballots": [
+        {
+          "author": "0xf960c6ab0dcfa7e8f3599b47753a1732d0615901",
+          "text": "How much will the park renovation cost in total?",
+          "group": 1
+        },
+        {
+          "author": "0x58ae19060a2c2ee51c4c46ef6f2ee23ad1417709",
+          "text": "When will the riverside park reopen to the public?",
+          "group": 2
+        },
+        {
+          "author": "0x432559a085edeed14b2ab09ce95a3701fb5193bc",
+          "text": "What is the date when visitors can enter the riverside park again after renovations?",
+          "group": 2
+        }
+      ],
+      "returned": {
+        "0xf960c6ab0dcfa7e8f3599b47753a1732d0615901": "How many players are on a baseball team?"
+      },
+      "groups": [
+        {
+          "question": "How much will the park renovation cost in total?",
+          "support": 1
+        },
+        {
+          "question": "When will the riverside park reopen to the public?",
+          "support": 2
+        }
+      ],
+      "floor": 2
+    }
+  }
+]

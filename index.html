@@ -1,0 +1,47 @@
+<!doctype html>
+<html lang="en">
+  <head>
+    <meta charset="utf-8" />
+    <meta name="viewport" content="width=device-width,initial-scale=1" />
+    <title>Floorprint · Public hearings</title>
+    <link href="./paper.css" rel="stylesheet" />
+  </head>
+  <body>
+    <header>
+      <a class="word" href="./"><i class="mark"></i>Floorprint</a
+      ><span class="motto">Public hearings</span>
+      <div id="identity"></div>
+    </header>
+    <div class="layout">
+      <nav>
+        <button id="convene">＋ Convene hearing</button>
+        <div class="navcap">
+          <b>Hearings</b
+          ><button id="reload" aria-label="Reload final records">
+            Refresh
+          </button>
+        </div>
+        <div id="archive"></div>
+        <section class="rules">
+          <h3>Who gets the floor?</h3>
+          <p>
+            Three delegates ask one question each. Equivalent questions pool
+            support. The largest group opens the hearing.
+          </p>
+          <p>In a tie, the first accepted question opens.</p>
+        </section>
+        <a id="deployment" target="_blank">Stable Studionet · 61999</a>
+      </nav>
+      <main>
+        <div id="local"></div>
+        <div id="feedback" hidden role="status"></div>
+        <div id="room"><h1>Opening the public record…</h1></div>
+      </main>
+    </div>
+    <dialog>
+      <button id="close" aria-label="Close">×</button>
+      <div id="content"></div>
+    </dialog>
+    <script type="module" src="./floor.js"></script>
+  </body>
+</html>
